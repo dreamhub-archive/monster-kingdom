@@ -1,0 +1,337 @@
+macro "macro"
+	elem 
+		name = "TAB"
+		command = "ShowPlayerList"
+		is-disabled = false
+	elem 
+		name = "TAB+UP"
+		command = "HidePlayerList"
+		is-disabled = false
+	elem 
+		name = "RETURN"
+		command = "Chat"
+		is-disabled = false
+	elem 
+		name = "ESCAPE"
+		command = "CancelVerb"
+		is-disabled = false
+	elem 
+		name = "SPACE"
+		command = "InteractVerb"
+		is-disabled = false
+	elem 
+		name = "B"
+		command = "CancelVerb"
+		is-disabled = false
+	elem 
+		name = "C"
+		command = "CancelVerb"
+		is-disabled = false
+	elem 
+		name = "I"
+		command = "CancelVerb"
+		is-disabled = false
+	elem 
+		name = "F1"
+		command = ".options"
+		is-disabled = false
+	elem 
+		name = "F2"
+		command = ".screenshot"
+		is-disabled = false
+	elem 
+		name = "F3"
+		command = "ShowVerbs"
+		is-disabled = false
+	elem 
+		name = "F4"
+		command = ".profile"
+		is-disabled = false
+	elem 
+		name = "SHIFT"
+		command = "ShiftDown"
+		is-disabled = false
+	elem 
+		name = "SHIFT+UP"
+		command = "ShiftUp"
+		is-disabled = false
+
+
+menu "menu"
+	elem 
+		name = "&File"
+		command = ""
+		category = ""
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "&Quit"
+		command = ".quit"
+		category = "&File"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+
+
+window "MainWindow"
+	elem "MainWindow"
+		type = MAIN
+		pos = 281,0
+		size = 800x600
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		on-size = ""
+		title = "Monster Kingdom"
+		titlebar = true
+		statusbar = false
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = 'Icons\\PokemonGraphics\\IntIcon64.dmi'
+		image = 'Icons\\Images\\IntBG.png'
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = "macro"
+		menu = ""
+		on-close = "QuitVerb"
+	elem "label3"
+		type = LABEL
+		pos = 560,560
+		size = 232x24
+		anchor1 = 70,93
+		anchor2 = 99,97
+		font-family = ""
+		font-size = 0
+		font-style = "bold"
+		text-color = #ffffff
+		background-color = #2a2a2a
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = line
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		on-size = ""
+		text = "Press Enter to Chat"
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+	elem "MainOutput"
+		type = OUTPUT
+		pos = 560,40
+		size = 232x520
+		anchor1 = 70,7
+		anchor2 = 99,93
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #ffffff
+		background-color = #151515
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "max-lines"
+		on-size = ""
+		link-color = #c0c0c0
+		visited-color = #c0c0c0
+		style = "IMG.icon {width: 16px; height: 24px}"
+		enable-http-images = false
+		max-lines = 1000
+		image = ""
+	elem "MainMap"
+		type = MAP
+		pos = 8,40
+		size = 544x544
+		anchor1 = 1,7
+		anchor2 = 69,97
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = true
+		right-click = false
+		saved-params = "icon-size"
+		on-size = ""
+		icon-size = 0
+		text-mode = false
+		on-show = ""
+		on-hide = ""
+		style = ""
+
+window "ScreenSizeWindow"
+	elem "ScreenSizeWindow"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		on-size = ""
+		title = ""
+		titlebar = false
+		statusbar = false
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = ""
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = "macro"
+		menu = ""
+		on-close = ""
+	elem "SizeLabel"
+		type = LABEL
+		pos = 0,0
+		size = 640x480
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		on-size = ""
+		text = ""
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+
+window "VerbsWindow"
+	elem "VerbsWindow"
+		type = MAIN
+		pos = 281,0
+		size = 400x200
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		on-size = ""
+		title = "Verbs"
+		titlebar = true
+		statusbar = false
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = ""
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = "macro"
+		menu = ""
+		on-close = ""
+	elem "info1"
+		type = INFO
+		pos = 0,0
+		size = 400x200
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #ffffff
+		background-color = #151515
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = true
+		right-click = false
+		saved-params = ""
+		on-size = ""
+		highlight-color = #00ff00
+		tab-text-color = #ffffff
+		tab-background-color = #2a2a2a
+		tab-font-family = ""
+		tab-font-size = 0
+		tab-font-style = "bold"
+		allow-html = true
+		multi-line = true
+		on-show = ""
+		on-hide = ""
+		on-tab = ""
+

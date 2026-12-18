@@ -1,0 +1,26 @@
+obj/Items/Clothes
+	maxBuy=1
+	price=100
+	icon='Characters.dmi'
+	desc="Buy a new outfit to customize your look."
+	BoughtBy(var/mob/M)
+		M.GiveMedal("Fashionista")
+		M.icon_state=src.icon_state
+	Fighter01
+		icon_state="Fighter01"
+	Fighter02
+		icon_state="Fighter02"
+	Fighter03
+		icon_state="Fighter03"
+	Fighter04
+		icon_state="Fighter04"
+	Fighter05
+		icon_state="Fighter05"
+	Fighter06
+		icon_state="Fighter06"
+	Fighter07
+		icon_state="Fighter07"
+	Fighter08
+		icon_state="Fighter08"
+	Lancer01
+		icon_state="Lancer01"

@@ -1,0 +1,86 @@
+obj/Supplemental/CaveUnderTurf
+	layer=TURF_LAYER
+	icon_state="TBLR"
+	Cave01
+		icon='CaveFloor.dmi'
+	Mine01
+		icon='MineFloor.dmi'
+
+turf/Caves
+	CaveFloors
+		icon_state="Floor"
+		var/extraStates=8
+		New()
+			src.icon_state="Floor[rand(1,4)]"
+			if(prob(5))	spawn(1)	if(!src.contents.len)
+				src.icon_state="Floor[rand(5,src.extraStates)]"
+			return ..()
+		Cave01
+			icon='Cave01.dmi'
+		Mine01
+			icon='Mine01.dmi'
+
+turf/Supplemental
+	CaveFillers
+		density=1
+		icon_state="TBLR"
+		layer=myEFFECTS_LAYER
+		Cave01
+			icon='CaveWallTop.dmi'
+		Mine01
+			icon='MineWallTop.dmi'
+
+turf/AutoEdges
+	CaveWallTop
+		density=1
+		topDensity=0
+		icon_state="TR"
+		icon='CaveWallTop.dmi'
+		alsoMergesInto=list("/turf/Supplemental/CaveFillers")
+	CaveWall
+		density=1
+		stackedHeight=3
+		icon_state="TBLR"
+		icon='CaveWall.dmi'
+		alsoMergesInto=list("/turf/AutoEdges/CaveWallTop")
+	CaveWallInt
+		density=1
+		bottomSpikes=1
+		icon_state="BLR"
+		icon='CaveWallInt.dmi'
+		alsoMergesInto=list("/turf/AutoEdges/CaveWallTop","/turf/AutoEdges/CaveFloorTop")
+	CaveFloor
+		icon='CaveFloor.dmi'
+		alsoMergesInto=list("/turf/Caves/CaveFloors","/turf/AutoEdges/CaveWallInt")
+	CaveFloorTop
+		density=1
+		topDensity=0
+		icon_state="TL"
+		icon='CaveFloor.dmi'
+
+	MineWallTop
+		density=1
+		topDensity=0
+		icon_state="TR"
+		icon='MineWallTop.dmi'
+		alsoMergesInto=list("/turf/Supplemental/CaveFillers")
+	MineWall
+		density=1
+		stackedHeight=3
+		icon_state="TBLR"
+		icon='MineWall.dmi'
+		alsoMergesInto=list("/turf/AutoEdges/MineWallTop")
+	MineWallInt
+		density=1
+		bottomSpikes=1
+		icon_state="BLR"
+		icon='MineWallInt.dmi'
+		alsoMergesInto=list("/turf/AutoEdges/MineWallTop","/turf/AutoEdges/MineFloorTop")
+	MineFloor
+		icon='MineFloor.dmi'
+		alsoMergesInto=list("/turf/Caves/CaveFloors","/turf/AutoEdges/MineWallInt")
+	MineFloorTop
+		density=1
+		topDensity=0
+		icon_state="TL"
+		icon='MineFloor.dmi'

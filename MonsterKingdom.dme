@@ -1,0 +1,95 @@
+// DM Environment file for PokemonOnline.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Code"
+#define FILE_DIR "Icons"
+#define FILE_DIR "Icons/AutoTiles"
+#define FILE_DIR "Icons/BattleBGs"
+#define FILE_DIR "Icons/Battlers"
+#define FILE_DIR "Icons/HouseRed"
+#define FILE_DIR "Icons/HUD"
+#define FILE_DIR "Icons/Images"
+#define FILE_DIR "Icons/Other"
+#define FILE_DIR "Icons/OverworldMonsters"
+#define FILE_DIR "Icons/PokemonGraphics"
+#define FILE_DIR "Icons/RpgMakerGraphics"
+#define FILE_DIR "Sound"
+#define FILE_DIR "Sound/Music"
+#define FILE_DIR "Sound/Notes"
+#define FILE_DIR "Sound/SoundEffects"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Interface.dmf"
+#include "Map.dmm"
+#include "Code\AddName.dm"
+#include "Code\AutoEdges.dm"
+#include "Code\AutoLayering.dm"
+#include "Code\BattleBGs.dm"
+#include "Code\Battles.dm"
+#include "Code\CaveGen.dm"
+#include "Code\CaveTurfs.dm"
+#include "Code\ChooseBattlePet.dm"
+#include "Code\Damage.dm"
+#include "Code\EXP.dm"
+#include "Code\Fog.dm"
+#include "Code\FormatPainter.dm"
+#include "Code\GetInventoryItem.dm"
+#include "Code\GetNumber.dm"
+#include "Code\GM.dm"
+#include "Code\Gold.dm"
+#include "Code\HUD.dm"
+#include "Code\HUDBattle.dm"
+#include "Code\HUDChoices.dm"
+#include "Code\HUDMessages.dm"
+#include "Code\HUDWriteLine.dm"
+#include "Code\HUDWriteList.dm"
+#include "Code\IconProcs.dm"
+#include "Code\Interact.dm"
+#include "Code\Items.dm"
+#include "Code\ItemsOutfits.dm"
+#include "Code\Main.dm"
+#include "Code\MainMenu.dm"
+#include "Code\Medals.dm"
+#include "Code\Movement.dm"
+#include "Code\Moves.dm"
+#include "Code\MovesRPG.dm"
+#include "Code\NPCs.dm"
+#include "Code\ObjDecorations.dm"
+#include "Code\ObjTurfs.dm"
+#include "Code\Pets.dm"
+#include "Code\PetsRPGMaker.dm"
+#include "Code\PlayerList.dm"
+#include "Code\Procs.dm"
+#include "Code\ProcsPets.dm"
+#include "Code\ProcsPixel.dm"
+#include "Code\ProcsUtility.dm"
+#include "Code\ProfileDatums.dm"
+#include "Code\RandomDecor.dm"
+#include "Code\Save.dm"
+#include "Code\ScreenMove.dm"
+#include "Code\ShowScreenEffect.dm"
+#include "Code\StatTracking.dm"
+#include "Code\StatusEffects.dm"
+#include "Code\SubChecking.dm"
+#include "Code\SubLoad.dm"
+#include "Code\Test.dm"
+#include "Code\Turfs.dm"
+#include "Code\UpdateNotes.dm"
+#include "Code\Vars.dm"
+#include "Code\Vehicles.dm"
+#include "Code\Verbs.dm"
+// END_INCLUDE
+
