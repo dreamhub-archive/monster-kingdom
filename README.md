@@ -21,4 +21,6 @@ Sixty-one sound files, and an in-source update log.
 **Browse it with sprite previews and in-page file viewing:**
 https://archive.atomixentertainment.org/monster-kingdom
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
